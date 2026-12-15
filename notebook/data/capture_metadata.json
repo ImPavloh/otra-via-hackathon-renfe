@@ -1,0 +1,78 @@
+{
+  "service_date": "2026-12-14",
+  "captured_at_utc": "2026-12-14T12:54:07.582650+00:00",
+  "captured_at_madrid": "2026-12-14T13:54:07.582650+01:00",
+  "attribution": "Prototipo no oficial · Origen de los datos: Renfe Operadora (Data Renfe, CC BY 4.0)",
+  "feeds": {
+    "alerts": {
+      "url": "https://gtfsrt.renfe.com/alerts.json",
+      "file": "alerts_2026-12-14.json",
+      "bytes": 66127,
+      "sha256": "a47b8ca2a6d252fbefa2d3e3d696539ddce224336a3a62235e91d86cafe9575c",
+      "entity_count": 70,
+      "header_timestamp_unix": 1797252846,
+      "header_timestamp_utc": "2026-12-14T12:54:06+00:00",
+      "header_timestamp_madrid": "2026-12-14T13:54:06+01:00",
+      "http_headers": {
+        "last_modified": "Mon, 14 Dec 2026 12:54:05 GMT",
+        "etag": "\"6b1fe6ee-1024f:dtagent10351261123132658mLWD\"",
+        "content_type": "application/json"
+      }
+    },
+    "trip_updates": {
+      "url": "https://gtfsrt.renfe.com/trip_updates.json",
+      "file": "trip_updates_2026-12-14.json",
+      "bytes": 189524,
+      "sha256": "faf95b7bca01be43280349757482cac92974758e1f82e09fd159fcc1c35c415f",
+      "entity_count": 468,
+      "header_timestamp_unix": 1797252844,
+      "header_timestamp_utc": "2026-12-14T12:54:04+00:00",
+      "header_timestamp_madrid": "2026-12-14T13:54:04+01:00",
+      "http_headers": {
+        "last_modified": "Mon, 14 Dec 2026 12:54:03 GMT",
+        "etag": "\"6b1fe6ec-2e454:dtagent10351261123132658mLWD\"",
+        "content_type": "application/json"
+      }
+    },
+    "vehicle_positions": {
+      "url": "https://gtfsrt.renfe.com/vehicle_positions.json",
+      "file": "vehicle_positions_2026-12-14.json",
+      "bytes": 176710,
+      "sha256": "12e88bb360df0206de21dd91b31623bacaf68af5c2326c1230046141a8ee96c9",
+      "entity_count": 461,
+      "header_timestamp_unix": 1797252844,
+      "header_timestamp_utc": "2026-12-14T12:54:04+00:00",
+      "header_timestamp_madrid": "2026-12-14T13:54:04+01:00",
+      "http_headers": {
+        "last_modified": "Mon, 14 Dec 2026 12:54:04 GMT",
+        "etag": "\"6b1fe6ed-2b246:dtagent10351261123132658mLWD\"",
+        "content_type": "application/json"
+      }
+    },
+    "gtfs": {
+      "url": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+      "file": "gtfs_2026-12-14.zip",
+      "raw_zip_bytes": 15839440,
+      "raw_zip_sha256": "34a5f7f346ec2c361d1d71be6848850d31c17b677e7675b387e912a86c1fd010",
+      "filtered_zip_bytes": 491358,
+      "filtered_zip_sha256": "0ef9d2988dd7a008539df79491e0f495460a71e200295aef3a77c4cbbf1e8599",
+      "http_headers": {
+        "last_modified": "Mon, 14 Dec 2026 03:09:14 GMT",
+        "etag": "\"6b1f5dda-f1b0d0\"",
+        "content_type": "application/zip"
+      },
+      "stats": {
+        "calendar_raw": 450,
+        "calendar_kept": 15,
+        "trips_raw": 133772,
+        "trips_kept": 5036,
+        "stop_times_raw": 1834807,
+        "stop_times_kept": 67467,
+        "agency_rows": 1,
+        "routes_rows": 282,
+        "stops_rows": 1153,
+        "transfers_rows": 19
+      }
+    }
+  }
+}

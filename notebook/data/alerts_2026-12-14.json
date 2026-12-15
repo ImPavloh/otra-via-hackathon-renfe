@@ -1,0 +1,2180 @@
+{
+  "header": {
+    "gtfsRealtimeVersion": "2.0",
+    "timestamp": "1797252846"
+  },
+  "entity": [{
+    "id": "AVISO_532434",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797243900"
+      }],
+      "informedEntity": [{
+        "stopId": "10002"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ASCENSOR Nº 2 DE LA ESTACION DE POZUELO ESTA FUERA DE SERVICIO.VIA 2 SENTIDO VILLALBA.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532417",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797235080"
+      }],
+      "informedEntity": [{
+        "stopId": "60100"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ASCENSOR 6 CON ACCESO A PASARELA - GRAN VIA SE ENCUENTRA FUERA DE SERVICIO.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_483553",
+    "alert": {
+      "activePeriod": [{
+        "start": "1774611420"
+      }],
+      "informedEntity": [{
+        "routeId": "10T0111C9"
+      }, {
+        "routeId": "10T0112C9"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "#MadC9 Por obras de reforma integral en la línea C-9, se encuentra suspendido el servicio de trenes entre las estaciones de Cercedilla-Puerto de Navacerrada-Los Cotos. Se ha establecido un servicio especial de autobuses con reserva de plaza.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_530712",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796498280"
+      }],
+      "informedEntity": [{
+        "stopId": "35009"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación Zarzaquemada, con acceso a vía 1, sentido Móstoles-El Soto. Se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_530711",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796498220"
+      }],
+      "informedEntity": [{
+        "stopId": "35009"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación Zarzaquemada, con acceso a vía 2, sentido Humanes. Se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_529730",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796054640"
+      }],
+      "informedEntity": [{
+        "stopId": "10007"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Majadahonda, con acceso a vía 1, sentido Príncipe Pío-Chamartín, se encuentra fuera de servicio",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_529714",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796054280"
+      }],
+      "informedEntity": [{
+        "stopId": "18002"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Nuevos Ministerios, con acceso a vía 6, sentido Colmenar y Alcobendas-San Sebastián de los Reyes, se encuentra fuera de servicio",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_519283",
+    "alert": {
+      "activePeriod": [{
+        "start": "1791788580"
+      }],
+      "informedEntity": [{
+        "stopId": "18002"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Nuevos Ministerios, con acceso desde Calle de Raimundo Fernández Villaverde a vestíbulo de Cercanías y Metro, se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532429",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797241260"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0001C1"
+      }, {
+        "routeId": "30T0002C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ACTUALIZACIÓN \r\n\r\nLínea C-1\t   \r\n\r\nTren con salida de UTRERA a las 9:38h y con destino LORA DEL RÍO, circula con una demora de 19 minutos.  \r\n\r\nSentimos las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532425",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797238500"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0007C4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-4   \r\n\r\nTren circular con salida a las 10:00h y con destino SEVILLA SANTA JUSTA, no presta servicio.   \r\n\r\nViajeros encaminados a la siguiente circulación con salida de SEVILLA SANTA JUSTA a las 10:30 horas. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532423",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797237180"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0007C4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-4 \r\n\r\nTren circular con salida a las 09:30h con destino SEVILLA SANTA JUSTA, efectuará su salida con unos minutos de demora. \r\n\r\nSentimos las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532418",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797236940"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0001C1"
+      }, {
+        "routeId": "30T0002C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-1  \r\n\r\nViajeros del tren con salida de UTRERA a las 9:38h y con destino LORA DEL RÍO, deben realizar un TRANSBORDO en la estación de SEVILLA SANTA JUSTA, a las 10:12h. Sigan las indicaciones del personal de Renfe, por favor.\r\n\r\nSentimos las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532400",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797233460"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0003C2"
+      }, {
+        "routeId": "30T0004C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-2  \r\n\r\nTren con salida a las 08:12h de la estación de SEVILLA SANTA JUSTA y con destino CARTUJA, efectúa dicha salida con 16 minutos de demora. \r\n\r\nSentimos las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532396",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797232740"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0003C2"
+      }, {
+        "routeId": "30T0004C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-2  \r\n\r\nTren con salida a las 08:12h de la estación de SEVILLA SANTA JUSTA y con destino CARTUJA, efectuará su salida con unos minutos de demora. \r\n\r\nSentimos las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532408",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797229980"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0007C4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": " Línea C-4  \r\n\r\nTren circular con salida a las 07:57h y con destino SEVILLA SANTA JUSTA, no presta servicio.  \r\n\r\nViajeros encaminados a la siguiente circulación con salida de SEVILLA SANTA JUSTA a las 8:29 horas. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532407",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797229200"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0007C4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-4 \r\n\r\nTren circular con salida a las 06:52h y con destino SEVILLA SANTA JUSTA circula con una demora aproximada de 16 minutos a su paso por la estación de PALACIO DE CONGRESOS.\r\n\r\nLimitaciones de velocidad.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532403",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797227460"
+      }],
+      "informedEntity": [{
+        "stopId": "51111"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Actualmente, por motivos técnicos, el ascensor de la vía 2 de la estación de Bellavista se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_512188",
+    "alert": {
+      "activePeriod": [{
+        "start": "1788837720"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0036C3"
+      }, {
+        "routeId": "30T0034C3"
+      }, {
+        "routeId": "30T0035C3"
+      }, {
+        "routeId": "30T0005C3"
+      }, {
+        "routeId": "30T0006C3"
+      }, {
+        "routeId": "30T0039C3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ATENCIÓN Línea C3: \r\nPor obras de mejora en la infraestructura y para los trenes con origen/destino Madrid:  \r\nSe establece un Plan Alternativo de Transporte por carretera entre las estaciones de Los Rosales y Cazalla-Constantina. \r\nEntre Los Rosales y Sevilla Santa Justa el recorrido se realiza con trenes de la línea C1.  \r\n(Consulta nuevos horarios por obras en canales oficiales y App). Gracias por tu comprensión. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_442950",
+    "alert": {
+      "activePeriod": [{
+        "start": "1749487440"
+      }],
+      "informedEntity": [{
+        "routeId": "30T0036C3"
+      }, {
+        "routeId": "30T0034C3"
+      }, {
+        "routeId": "30T0035C3"
+      }, {
+        "routeId": "30T0005C3"
+      }, {
+        "routeId": "30T0006C3"
+      }, {
+        "routeId": "30T0039C3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Para los trenes de la línea C3 con origen o destino MÉRIDA, CÁCERES, PLASENCIA y MADRID son válidos los títulos de viaje de Cercanías sin reserva de plaza asignada. Desde el día 3 de febrero, el transporte de bicicletas y otros elementos de movilidad individual y el viaje con animales de compañía, se rige por las condiciones generales de Media Distancia Convencional.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_528805",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795761540"
+      }],
+      "informedEntity": [{
+        "stopId": "43000"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Actualmente, por motivos técnicos, el ascensor del vestíbulo de la estación de San Jeronimo se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_526478",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794817620"
+      }],
+      "informedEntity": [{
+        "stopId": "43000"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Actualmente, por motivos técnicos, el ascensor del anden de la estación de San Jeronimo se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_525925",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794547800"
+      }],
+      "informedEntity": [{
+        "stopId": "51111"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Actualmente, por motivos técnicos, el ascensor de la vía 1 de la estación de Bellavista se encuentra fuera de servicio. Si tiene Movilidad Reducida y origen o destino en esta estación, contacte a través de los puntos de información en estaciones, máquinas auto venta o en el 954 485 672. Disculpe las molestias.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532451",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797250260"
+      }],
+      "informedEntity": [{
+        "routeId": "31T0001C1"
+      }, {
+        "routeId": "31T0002C1"
+      }, {
+        "routeId": "31T0007C1"
+      }, {
+        "routeId": "31T0008C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-1.        \r\n\r\nTren con salida a las 13:15h de la estación de CÁDIZ y con destino, JEREZ DE LA FRONTERA efectuará su salida con unos minutos de demora.  \r\n\r\nLimitaciones de velocidad.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_528710",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795693440"
+      }],
+      "informedEntity": [{
+        "stopId": "51409"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor vía 1 de la estación de Estadio se encuentra fuera de servicio. Estación inaccesible para personas con movilidad reducida en trayectos con dirección Jerez y Chiclana. Para más información contacten con el tl. 856 170 290. Disculpen las molestias",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532441",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797251580"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0019C2"
+      }, {
+        "routeId": "32T0020C2"
+      }, {
+        "routeId": "32T0004C2"
+      }, {
+        "routeId": "32T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C-2 \r\n \r\nTren con salida a las 13:40h de la estación de MÁLAGA CENTRO-ALAMEDA y con destino ÁLORA, sale con una demora de 20 minutos. \r\n \r\nAvería de un tren.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532323",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797149760"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0001C1"
+      }, {
+        "routeId": "32T0002C1"
+      }, {
+        "routeId": "32T0019C2"
+      }, {
+        "routeId": "32T0020C2"
+      }, {
+        "routeId": "32T0004C2"
+      }, {
+        "routeId": "32T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Renfe Cercanías Málaga informa que el andén 1 de la estación de la Colina no es accesible temporalmente para PMR por avería de ascensor. Rogamos disculpen las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_528454",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795613940"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0001C1"
+      }, {
+        "routeId": "32T0002C1"
+      }, {
+        "routeId": "32T0019C2"
+      }, {
+        "routeId": "32T0020C2"
+      }, {
+        "routeId": "32T0004C2"
+      }, {
+        "routeId": "32T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Renfe Cercanías Málaga informa que la estación Los Boliches no es accesible temporalmente para PMR por avería de ascensor. Rogamos disculpen las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_528396",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795601340"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0001C1"
+      }, {
+        "routeId": "32T0002C1"
+      }, {
+        "routeId": "32T0019C2"
+      }, {
+        "routeId": "32T0020C2"
+      }, {
+        "routeId": "32T0004C2"
+      }, {
+        "routeId": "32T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Renfe Cercanías Málaga informa que el andén 1 de la estación de Guadalhorce no es accesible temporalmente para PMR por avería de ascensor. Rogamos disculpen las molestias. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_516966",
+    "alert": {
+      "activePeriod": [{
+        "start": "1790850060"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0001C1"
+      }, {
+        "routeId": "32T0002C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Renfe Cercanías Málaga informa que la estación de TORREBLANCA no es accesible temporalmente para PMR, por motivos de mejora de la estación. Rogamos disculpen las molestias(-)",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_465103",
+    "alert": {
+      "activePeriod": [{
+        "start": "1763538000"
+      }],
+      "informedEntity": [{
+        "routeId": "32T0001C1"
+      }, {
+        "routeId": "32T0002C1"
+      }, {
+        "routeId": "32T0019C2"
+      }, {
+        "routeId": "32T0020C2"
+      }, {
+        "routeId": "32T0004C2"
+      }, {
+        "routeId": "32T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Renfe Cercanías Málaga informa que la estación de Plaza Mayor no es accesible temporalmente para PMR. Rogamos disculpen las molestias",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_531530",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796796840"
+      }],
+      "informedEntity": [{
+        "stopId": "64203"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Alfafar- Benetússer, sentido Gandia y Xàtiva de vía 1, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de  Alfafar- Benetússer, sentit Gandia i Xàtiva de via 1, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530963",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796563920"
+      }],
+      "informedEntity": [{
+        "stopId": "65002"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de València La Font de Sant Lluís, sentido Castelló de vía 2, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de València La Font de Sant Lluís, sentit Castelló de via 2, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530422",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796377380"
+      }],
+      "informedEntity": [{
+        "stopId": "65005"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Albuixech, sentido Castelló de vía 2, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Albuixech, sentit Castelló de via 2, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530031",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796194140"
+      }],
+      "informedEntity": [{
+        "stopId": "64103"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "En estos momentos Renfe no garantiza accesibilidad a la estación de Carcaixent para usuarios con movilidad reducida. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "En estos moments Renfe no garantix accessibilitat a l\u0027estació de Carcaixent per a usuaris amb mobilitat reduïda. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530030",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796194080"
+      }],
+      "informedEntity": [{
+        "stopId": "64103"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Carcaixent, sentido Xàtiva de vía 1, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Carcaixent, sentit Xàtiva de via 1, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_529624",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796031000"
+      }],
+      "informedEntity": [{
+        "stopId": "64100"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Xàtiva, sentido L\u0027Alcúdia de vía 1, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Xàtiva, sentit L\u0027Alcúdia de via 1, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_528724",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795696020"
+      }],
+      "informedEntity": [{
+        "routeId": "40T0054C3"
+      }, {
+        "routeId": "40T0044C3"
+      }, {
+        "routeId": "40T0043C3"
+      }, {
+        "routeId": "40T0055C3"
+      }, {
+        "routeId": "40T0017C3"
+      }, {
+        "routeId": "40T0046C3"
+      }, {
+        "routeId": "40T0008C3"
+      }, {
+        "routeId": "40T0045C3"
+      }, {
+        "routeId": "40T0007C3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "#Línea C3. Entran en vigor nuevos horarios a partir del 30 de noviembre. Los Cercanías de la línea C3 modifican su cabecera de origen y destino a la estación de València Font de Sant Lluis, debido a la finalización de las obras de mejora de la infraestructura en la misma. Los viajeros con título de transporte SUMA y origen/destino València Nord, pueden realizar transbordo en València Sant Isidre con Metro. Los viajeros con origen/destino València Nord y con título de transporte válido para viajar en Cercanías, pueden realizar transbordo en València Font de Sant Lluis utilizando los servicios de la línea C6. Pueden consultar los horarios a través de nuestra página web:\r\nhttps://www.renfe.com/es/es/cercanias/cercanias-valencia/horarios#/buscar",
+          "language": "es"
+        }, {
+          "text": "#Línia C3. Entren en vigor nous horaris a partir del 30 de novembre. Els Cercanías de la línia C3 modifiquen la seua capçalera d\u0027origen i destinació a l\u0027estació de València Font de Sant Lluis, a causa de la finalització de les obres de millora de la infraestructura en esta. Els viatgers amb títol de transport SUMA i origen/destine València Nord, poden realitzar transbord a València Sant Isidre amb Metro. Els viatgers amb origen/destine València Nord i amb títol de transport vàlid per a viatjar en Cercanías, poden realitzar transbord a València Font de Sant Lluis utilitzant els serveis de la línia C6. Poden consultar els horaris a través de la nostra pàgina web:\r\nhttps://www.renfe.com/es/es/cercanias/cercanias-valencia/horarios#/buscar",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_523139",
+    "alert": {
+      "activePeriod": [{
+        "start": "1793449020"
+      }],
+      "informedEntity": [{
+        "stopId": "69104"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Cullera, sentido Gandia de vías 1-3, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Cullera, sentit Gandia de vias 1-3, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_519596",
+    "alert": {
+      "activePeriod": [{
+        "start": "1791974520"
+      }],
+      "informedEntity": [{
+        "stopId": "69103"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Sueca , sentido Gandia de vía 1, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Sueca, sentit Gandía de via 1, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_505428",
+    "alert": {
+      "activePeriod": [{
+        "start": "1785751440"
+      }],
+      "informedEntity": [{
+        "stopId": "64203"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Ascensor de la estación de Alfafar- Benetusser paso urbano, acceso a paso inferior, se encuentra fuera de servicio. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Ascensor de l\u0027estació de Alfafar- Benetusser, pas urbà, accés a pas inferior, es troba fora de servei. Disculpen les molèsties.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_470390",
+    "alert": {
+      "activePeriod": [{
+        "start": "1767421620"
+      }],
+      "informedEntity": [{
+        "routeId": "40T0031C5"
+      }, {
+        "routeId": "40T0053C5"
+      }, {
+        "routeId": "40T0056C5"
+      }, {
+        "routeId": "40T0020C5"
+      }, {
+        "routeId": "40T0012C5"
+      }, {
+        "routeId": "40T0011C5"
+      }, {
+        "routeId": "40T0019C5"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "SERVICIO POR AUTOBÚS C-5: Plan alternativo de transporte por carretera. Más información: https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/avisos/plan-alternativo-carretera-zaragoza-teruel-sagunto-valencia-obras",
+          "language": "es"
+        }, {
+          "text": "SERVEI PER AUTOBÚS C-5: Pla alternatiu de transport per carretera. Més informació: https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/avisos/plan-alternativo-carretera-zaragoza-teruel-sagunto-valencia-obras",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_442947",
+    "alert": {
+      "activePeriod": [{
+        "start": "1749469860"
+      }],
+      "informedEntity": [{
+        "routeId": "40T0054C3"
+      }, {
+        "routeId": "40T0044C3"
+      }, {
+        "routeId": "40T0043C3"
+      }, {
+        "routeId": "40T0055C3"
+      }, {
+        "routeId": "40T0017C3"
+      }, {
+        "routeId": "40T0046C3"
+      }, {
+        "routeId": "40T0008C3"
+      }, {
+        "routeId": "40T0045C3"
+      }, {
+        "routeId": "40T0007C3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "SERVICIO POR AUTOBÚS C-3: Plan alternativo de transporte por carretera. Más información: https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2025/12/plan-transporte-c3-valencia",
+          "language": "es"
+        }, {
+          "text": "SERVEI PER AUTOBÚS C-3: Pla alternatiu de transport per carretera. Més informació: https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2025/12/plan-transporte-c3-valencia\r\n",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_446239",
+    "alert": {
+      "activePeriod": [{
+        "start": "1751362440"
+      }],
+      "informedEntity": [{
+        "routeId": "41T0023C2"
+      }, {
+        "routeId": "41T0025C2"
+      }, {
+        "routeId": "41T0024C2"
+      }, {
+        "routeId": "41T0027C2"
+      }, {
+        "routeId": "41T0026C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Plan alternativo de transporte para la Línea C2 de Cercanías por obras de Adif en la Región de Murcia. Consulte Horarios: https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/avisos/plan-alternativo-transporte-derovadp-obras-adif-ave-region-murcia",
+          "language": "es"
+        }, {
+          "text": "Plan alternativo de transporte para la Línea C2 de Cercanías por obras de Adif en la Región de Murcia. Consulte Horarios: https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/avisos/plan-alternativo-transporte-derovadp-obras-adif-ave-region-murcia",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532442",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797250980"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0004R2N"
+      }, {
+        "routeId": "51T0003R2N"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Circulación con demoras que pueden superar los 15 minutos debido a una incidencia en la infraestructura en Mollet-Sant Fost.",
+          "language": "es"
+        }, {
+          "text": "Circulació amb demores que poden superar els 15 minuts a causa d\u0027una incidència a la infraestructura a Mollet-Sant Fost.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532449",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797247200"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0041R4"
+      }, {
+        "routeId": "51T0042R4"
+      }, {
+        "routeId": "51T0020R4"
+      }, {
+        "routeId": "51T0031R4"
+      }, {
+        "routeId": "51T0214R4"
+      }, {
+        "routeId": "51T0032R4"
+      }, {
+        "routeId": "51T0019R4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Circulación con demoras que pueden superar los 15 minutos debido a una incidencia en la infraestructura en Fabra i Puig.",
+          "language": "es"
+        }, {
+          "text": "Circulació amb demores que poden superar els 15 minuts a causa d\u0027una incidència a la infraestructura a Fabra i Puig.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532448",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797247140"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0002R1"
+      }, {
+        "routeId": "51T0001R1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Circulación con demoras que pueden superar los 15 minutos debido a una incidencia operativa.",
+          "language": "es"
+        }, {
+          "text": "Circulació amb demores que poden superar els 15 minuts a causa d\u0027una incidència operativa.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532432",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797243480"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0040R3"
+      }, {
+        "routeId": "51T0206R3"
+      }, {
+        "routeId": "51T0195R3"
+      }, {
+        "routeId": "51T0218R3"
+      }, {
+        "routeId": "51T0207R3"
+      }, {
+        "routeId": "51T0015R3"
+      }, {
+        "routeId": "51T0210R3"
+      }, {
+        "routeId": "51T0196R3"
+      }, {
+        "routeId": "51T0208R3"
+      }, {
+        "routeId": "51T0016R3"
+      }, {
+        "routeId": "51T0039R3"
+      }, {
+        "routeId": "51T0211R3"
+      }, {
+        "routeId": "51T0197R3"
+      }, {
+        "routeId": "51T0200R3"
+      }, {
+        "routeId": "51T0209R3"
+      }, {
+        "routeId": "51T0212R3"
+      }, {
+        "routeId": "51T0198R3"
+      }, {
+        "routeId": "51T0201R3"
+      }, {
+        "routeId": "51T0202R3"
+      }, {
+        "routeId": "51T0199R3"
+      }, {
+        "routeId": "51T0127R3"
+      }, {
+        "routeId": "51T0203R3"
+      }, {
+        "routeId": "51T0045R3"
+      }, {
+        "routeId": "51T0215R3"
+      }, {
+        "routeId": "51T0033R3"
+      }, {
+        "routeId": "51T0128R3"
+      }, {
+        "routeId": "51T0204R3"
+      }, {
+        "routeId": "51T0046R3"
+      }, {
+        "routeId": "51T0216R3"
+      }, {
+        "routeId": "51T0034R3"
+      }, {
+        "routeId": "51T0205R3"
+      }, {
+        "routeId": "51T0194R3"
+      }, {
+        "routeId": "51T0217R3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "A causa de una incidencia en la infraestructura en la estación de Sant Martí de Centelles, los trenes circulan fuera de su horario habitual, con demoras que pueden superar los 20 minutos.",
+          "language": "es"
+        }, {
+          "text": "A causa d\u0027una incidència a la infraestructura a l\u0027estació de Sant Martí de Centelles, els trens circulen fora del seu horari habitual, amb demores que poden superar els 20 minuts.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530583",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796454420"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0025R2"
+      }, {
+        "routeId": "51T0013R2"
+      }, {
+        "routeId": "51T0026R2"
+      }, {
+        "routeId": "51T0014R2"
+      }, {
+        "routeId": "51T0027R2"
+      }, {
+        "routeId": "51T0028R2"
+      }, {
+        "routeId": "51T0191R2"
+      }, {
+        "routeId": "51T0192R2"
+      }, {
+        "routeId": "51T0095R2"
+      }, {
+        "routeId": "51T0096R2"
+      }, {
+        "routeId": "51T0004R2N"
+      }, {
+        "routeId": "51T0003R2N"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Por las obras de Adif en el entorno de Montcada, la circulación de las líneas R2 Nord y R2 queda interrumpida entre Sant Andreu y Mollet Sant Fost del 5 al 14 de diciembre. Se establece un servicio alternativo por carretera entre ambas estaciones, con servicios directos y con parada en las estaciones intermedias.",
+          "language": "es"
+        }, {
+          "text": "Per les obres dAdif a lentorn de Montcada, la circulació de les línies R2 Nord i R2 queda interrompuda entre Sant Andreu i Mollet Sant Fost del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions, amb serveis directes i amb parada a les estacions intermèdies.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_526429",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794757440"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0030R7"
+      }, {
+        "routeId": "51T0029R7"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat.",
+          "language": "es"
+        }, {
+          "text": "Sense servei ferroviari per obres a l\u0027entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_525563",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794396000"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0025R2"
+      }, {
+        "routeId": "51T0013R2"
+      }, {
+        "routeId": "51T0026R2"
+      }, {
+        "routeId": "51T0014R2"
+      }, {
+        "routeId": "51T0027R2"
+      }, {
+        "routeId": "51T0028R2"
+      }, {
+        "routeId": "51T0191R2"
+      }, {
+        "routeId": "51T0192R2"
+      }, {
+        "routeId": "51T0095R2"
+      }, {
+        "routeId": "51T0096R2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Por obras de Adif en el entorno de Castelldefels, del 12 de noviembre al 14 de diciembre se modifica temporalmente el servicio de la línea R2. Los trenes Granollers Centre - Castelldefels iniciarán y finalizarán su recorrido en Gavà.",
+          "language": "es"
+        }, {
+          "text": "Per obres d\u0027Adif a l\u0027entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_521823",
+    "alert": {
+      "activePeriod": [{
+        "start": "1792911720"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0040R3"
+      }, {
+        "routeId": "51T0206R3"
+      }, {
+        "routeId": "51T0195R3"
+      }, {
+        "routeId": "51T0218R3"
+      }, {
+        "routeId": "51T0207R3"
+      }, {
+        "routeId": "51T0015R3"
+      }, {
+        "routeId": "51T0210R3"
+      }, {
+        "routeId": "51T0196R3"
+      }, {
+        "routeId": "51T0208R3"
+      }, {
+        "routeId": "51T0016R3"
+      }, {
+        "routeId": "51T0039R3"
+      }, {
+        "routeId": "51T0211R3"
+      }, {
+        "routeId": "51T0197R3"
+      }, {
+        "routeId": "51T0200R3"
+      }, {
+        "routeId": "51T0209R3"
+      }, {
+        "routeId": "51T0212R3"
+      }, {
+        "routeId": "51T0198R3"
+      }, {
+        "routeId": "51T0201R3"
+      }, {
+        "routeId": "51T0202R3"
+      }, {
+        "routeId": "51T0199R3"
+      }, {
+        "routeId": "51T0127R3"
+      }, {
+        "routeId": "51T0203R3"
+      }, {
+        "routeId": "51T0045R3"
+      }, {
+        "routeId": "51T0215R3"
+      }, {
+        "routeId": "51T0033R3"
+      }, {
+        "routeId": "51T0128R3"
+      }, {
+        "routeId": "51T0204R3"
+      }, {
+        "routeId": "51T0046R3"
+      }, {
+        "routeId": "51T0216R3"
+      }, {
+        "routeId": "51T0034R3"
+      }, {
+        "routeId": "51T0205R3"
+      }, {
+        "routeId": "51T0194R3"
+      }, {
+        "routeId": "51T0217R3"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Circulación ferroviaria entre La Garriga - Puigcerdà/La Tor de Querol. Servicio alternativo por carretera entre Fabra i Puig - La Garriga. Servicio complementario por carretera entre La Garriga - Puigcerdà/La Tor de Querol.",
+          "language": "es"
+        }, {
+          "text": "Circulació ferroviària entre la Garriga i Puigcerdà/La Tor de Querol. Servei alternatiu per carretera entre Fabra i Puig - La Garriga. Servei complementari per carretera entre La Garriga - Puigcerdà/La Tor de Querol.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_523425",
+    "alert": {
+      "activePeriod": [{
+        "start": "1793544360"
+      }],
+      "informedEntity": [{
+        "stopId": "13208"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "SAN MAMES. Torres Quevedo irtenbidea: 2 trenbideko eskailera mekanikoak zerbitzuz kanpo daude. // Salida Torres Quevedo: escaleras mecánicas de vía 2 se encuentran fuera de servicio.",
+          "language": "es"
+        }, {
+          "text": "SAN MAMES. Torres Quevedo irtenbidea: 2 trenbideko eskailera mekanikoak zerbitzuz kanpo daude. // Salida Torres Quevedo: escaleras mecánicas de vía 2 se encuentran fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_529011",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795815060"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "UGAO MIRABALLES. 2. trenbideko igogailua zerbitzuz kanpo dago. // UGAO MIRABALLES. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }, {
+          "text": "UGAO MIRABALLES. 2. trenbideko igogailua zerbitzuz kanpo dago. // UGAO MIRABALLES. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_528103",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795497000"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ABAROA-SAN MIGUEL. 2. trenbideko igogailua zerbitzuz kanpo daude. // ABAROA-SAN MIGUEL. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }, {
+          "text": "ABAROA-SAN MIGUEL. 2. trenbideko igogailua zerbitzuz kanpo daude. // ABAROA-SAN MIGUEL. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_528083",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795496940"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ZORROTZA. 2. trenbideko igogailua zerbitzuz kanpo dago. // ZORROZA. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }, {
+          "text": "ZORROTZA. 2. trenbideko igogailua zerbitzuz kanpo dago. // ZORROZA. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_524436",
+    "alert": {
+      "activePeriod": [{
+        "start": "1793965080"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "LA PEÑA. 1. trenbideko eskailera mekanikoak zerbitzuz kanpo daude. //  LA PEÑA. Escalera mecánica de acceso a anden 1 fuera de servicio",
+          "language": "es"
+        }, {
+          "text": "LA PEÑA. 1. trenbideko eskailera mekanikoak zerbitzuz kanpo daude. //  LA PEÑA. Escalera mecánica de acceso a anden 1 fuera de servicio",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_512463",
+    "alert": {
+      "activePeriod": [{
+        "start": "1788967440"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "GÜEÑES. Matxura baten ondorioz, Güeneseko geltokiko sarbide nagusia itxita dago aldi baterako. Geltokiaren eraikinaren ondoko burdin hesi batetik sartzeko aukera ezarri da. //  El acceso principal de la estación de Güenes se encuentra temporalmente cerrado debido a una avería. Se ha habilitado un acceso por una verja colindante al edificio de la estación.",
+          "language": "es"
+        }, {
+          "text": "#BilboAldiriakC4 Matxura baten ondorioz, Güeneseko geltokiko sarbide nagusia itxita dago aldi baterako. Geltokiaren eraikinaren ondoko burdin hesi batetik sartzeko aukera ezarri da. // #BilbaoC4 El acceso principal de la estación de Güenes se encuentra temporalmente cerrado debido a una avería. Se ha habilitado un acceso por una verja colindante al edificio de la estación.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_508393",
+    "alert": {
+      "activePeriod": [{
+        "start": "1787041860"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "BIDEBIETA-BASAURI. Azpiegiturako lanak direla eta, sarbide berria egongo da, Agirre Lehendakaria etorbidearen eta Fauste kalearen artean dagoen plazatik. // BIDEBIETA-BASAURI. Debido a obras en la infraestructura, el acceso a la estación se realizará por la plaza situada entre Av. Agirre Lehendariak y Calle Fauste. ",
+          "language": "es"
+        }, {
+          "text": "BIDEBIETA-BASAURI. Azpiegiturako lanak direla eta, sarbide berria egongo da, Agirre Lehendakaria etorbidearen eta Fauste kalearen artean dagoen plazatik. // BIDEBIETA-BASAURI. Debido a obras en la infraestructura, el acceso a la estación se realizará por la plaza situada entre Av. Agirre Lehendariak y Calle Fauste. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_510941",
+    "alert": {
+      "activePeriod": [{
+        "start": "1778830380"
+      }],
+      "informedEntity": [{
+        "routeId": "60T0025C5"
+      }, {
+        "routeId": "60T0002C1"
+      }, {
+        "routeId": "60T0001C1"
+      }, {
+        "routeId": "60T0008C4"
+      }, {
+        "routeId": "60T0007C4"
+      }, {
+        "routeId": "60T0019C5"
+      }, {
+        "routeId": "60T0006C3"
+      }, {
+        "routeId": "60T0018C5"
+      }, {
+        "routeId": "60T0005C3"
+      }, {
+        "routeId": "60T0020C5"
+      }, {
+        "routeId": "60T0017C5"
+      }, {
+        "routeId": "60T0004C2"
+      }, {
+        "routeId": "60T0003C2"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Desertu-Barakaldoko geltokia hobetzeko obrak direla eta, eraikin zaharra aldi baterako itxita egongo da. Jarduketek irauten duten bitartean, eraikinaren ondoan egokitutako sarbide batetik egingo da sarrera eta irteera. Irisgarritasuna eta instalazioak hobetzeko lanean jarraitzen dugu. Barkatu eragozpenak. // Debido a las obras de mejora en la estación de Desertu-Barakaldo, el edificio antiguo permanecerá cerrado temporalmente. Mientras duren las actuaciones, la entrada y salida se realizará por un acceso habilitado junto al edificio. Seguimos trabajando para mejorar la accesibilidad y las instalaciones. Disculpen las molestias.",
+          "language": "es"
+        }, {
+          "text": "Desertu-Barakaldoko geltokia hobetzeko obrak direla eta, eraikin zaharra aldi baterako itxita egongo da. Jarduketek irauten duten bitartean, eraikinaren ondoan egokitutako sarbide batetik egingo da sarrera eta irteera. Irisgarritasuna eta instalazioak hobetzeko lanean jarraitzen dugu. Barkatu eragozpenak. // Debido a las obras de mejora en la estación de Desertu-Barakaldo, el edificio antiguo permanecerá cerrado temporalmente. Mientras duren las actuaciones, la entrada y salida se realizará por un acceso habilitado junto al edificio. Seguimos trabajando para mejorar la accesibilidad y las instalaciones. Disculpen las molestias.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_529731",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796057880"
+      }],
+      "informedEntity": [{
+        "stopId": "11405"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ORDIZIA. 1. trenbideko igogailua zerbitzuz kanpo dago. // ORDIZIA. Ascensor de vía 1 se encuentra fuera de servicio.\r\n",
+          "language": "es"
+        }, {
+          "text": "\r\n",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_528649",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795679940"
+      }],
+      "informedEntity": [{
+        "stopId": "11511"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Donostia. trenbideko igogailua zerbitzuz kanpo daude. //    Donosti. Ascensor se encuentra fuera de servicio. ",
+          "language": "es"
+        }, {
+          "text": "Donostia. trenbideko igogailua zerbitzuz kanpo daude. //    Donosti. Ascensor se encuentra fuera de servicio. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_532386",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797177600"
+      }],
+      "informedEntity": [{
+        "routeId": "61T0006C1"
+      }, {
+        "routeId": "61T0005C1"
+      }, {
+        "routeId": "61T0002C1"
+      }, {
+        "routeId": "61T0001C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ZUMARRAGA. 2. trenbideko igogailua zerbitzuz kanpo dago. // ZUMARRAGA. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }, {
+          "text": "ZUMARRAGA. 2. trenbideko igogailua zerbitzuz kanpo dago. // ZUMARRAGA. Ascensor de vía 2 se encuentra fuera de servicio.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_527977",
+    "alert": {
+      "activePeriod": [{
+        "start": "1795431540"
+      }],
+      "informedEntity": [{
+        "routeId": "61T0006C1"
+      }, {
+        "routeId": "61T0005C1"
+      }, {
+        "routeId": "61T0002C1"
+      }, {
+        "routeId": "61T0001C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "ZUMARRAGA. 2. trenbideko igogailua zerbitzuz kanpo daude. //  ZUMARRAGA. Ascensor de vía 2 se encuentra fuera de servicio. ",
+          "language": "es"
+        }, {
+          "text": "ZUMARRAGA. 2. trenbideko igogailua zerbitzuz kanpo daude. //  ZUMARRAGA. Ascensor de vía 2 se encuentra fuera de servicio. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "INFO_523929",
+    "alert": {
+      "activePeriod": [{
+        "start": "1793792640"
+      }],
+      "informedEntity": [{
+        "routeId": "61T0006C1"
+      }, {
+        "routeId": "61T0005C1"
+      }, {
+        "routeId": "61T0002C1"
+      }, {
+        "routeId": "61T0001C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "LOIOLA. 1. eta 2. trenbideko igogailuak zerbitzuz kanpo daude. // LOIOLA. Ascensores de vía 1 y 2 se encuentran fuera de servicio. ",
+          "language": "es"
+        }, {
+          "text": "LOIOLA. 1. eta 2. trenbideko igogailuak zerbitzuz kanpo daude. // LOIOLA. Ascensores de vía 1 y 2 se encuentran fuera de servicio. ",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_530566",
+    "alert": {
+      "activePeriod": [{
+        "start": "1796454480"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0094R11"
+      }, {
+        "routeId": "51T0093R11"
+      }, {
+        "routeId": "51T0119R11"
+      }, {
+        "routeId": "51T0120R11"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Por las obras de Adif en el entorno de Montcada, la circulación de la línea R11 queda interrumpida entre Sant Andreu y Granollers Centre del 5 al 14 de diciembre. Se establece un servicio alternativo por carretera entre ambas estaciones con servicios directos y un servicio complementario entre Girona y Sant Andreu.",
+          "language": "es"
+        }, {
+          "text": "Per les obres dAdif a lentorn de Montcada, la circulació de la línia R11 queda interrompuda entre Sant Andreu i Granollers Centre del 5 al 14 de desembre. Sestableix un servei alternatiu per carretera entre ambdues estacions amb serveis directes i un servei complementari entre Girona i Sant Andreu.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_526429",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794757440"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0110RT2"
+      }, {
+        "routeId": "51T0139R13"
+      }, {
+        "routeId": "51T0040R3"
+      }, {
+        "routeId": "51T0025R2"
+      }, {
+        "routeId": "51T0206R3"
+      }, {
+        "routeId": "51T0002R1"
+      }, {
+        "routeId": "51T0195R3"
+      }, {
+        "routeId": "51T0094R11"
+      }, {
+        "routeId": "51T0138RT1"
+      }, {
+        "routeId": "51T0140R13"
+      }, {
+        "routeId": "51T0105R16"
+      }, {
+        "routeId": "51T0218R3"
+      }, {
+        "routeId": "51T0013R2"
+      }, {
+        "routeId": "51T0116R14"
+      }, {
+        "routeId": "51T0041R4"
+      }, {
+        "routeId": "51T0207R3"
+      }, {
+        "routeId": "51T0015R3"
+      }, {
+        "routeId": "51T0026R2"
+      }, {
+        "routeId": "51T0213R13"
+      }, {
+        "routeId": "51T0123R15"
+      }, {
+        "routeId": "51T0210R3"
+      }, {
+        "routeId": "51T0196R3"
+      }, {
+        "routeId": "51T0014R2"
+      }, {
+        "routeId": "51T0164R15"
+      }, {
+        "routeId": "51T0106R16"
+      }, {
+        "routeId": "51T0042R4"
+      }, {
+        "routeId": "51T0208R3"
+      }, {
+        "routeId": "51T0016R3"
+      }, {
+        "routeId": "51T0039R3"
+      }, {
+        "routeId": "51T0211R3"
+      }, {
+        "routeId": "51T0048RL4"
+      }, {
+        "routeId": "51T0197R3"
+      }, {
+        "routeId": "51T0098R15"
+      }, {
+        "routeId": "51T0030R7"
+      }, {
+        "routeId": "51T0101R14"
+      }, {
+        "routeId": "51T0027R2"
+      }, {
+        "routeId": "51T0175R13"
+      }, {
+        "routeId": "51T0200R3"
+      }, {
+        "routeId": "51T0093R11"
+      }, {
+        "routeId": "51T0020R4"
+      }, {
+        "routeId": "51T0209R3"
+      }, {
+        "routeId": "51T0212R3"
+      }, {
+        "routeId": "51T0198R3"
+      }, {
+        "routeId": "51T0113R15"
+      }, {
+        "routeId": "51T0163R15"
+      }, {
+        "routeId": "51T0107R17"
+      }, {
+        "routeId": "51T0031R4"
+      }, {
+        "routeId": "51T0124R15"
+      }, {
+        "routeId": "51T0028R2"
+      }, {
+        "routeId": "51T0201R3"
+      }, {
+        "routeId": "51T0111RG1"
+      }, {
+        "routeId": "51T0202R3"
+      }, {
+        "routeId": "51T0102R14"
+      }, {
+        "routeId": "51T0191R2"
+      }, {
+        "routeId": "51T0010R2S"
+      }, {
+        "routeId": "51T0119R11"
+      }, {
+        "routeId": "51T0199R3"
+      }, {
+        "routeId": "51T0004R2N"
+      }, {
+        "routeId": "51T0214R4"
+      }, {
+        "routeId": "51T0032R4"
+      }, {
+        "routeId": "51T0047RL4"
+      }, {
+        "routeId": "51T0171R15"
+      }, {
+        "routeId": "51T0029R7"
+      }, {
+        "routeId": "51T0099RL3"
+      }, {
+        "routeId": "51T0127R3"
+      }, {
+        "routeId": "51T0097R15"
+      }, {
+        "routeId": "51T0114R15"
+      }, {
+        "routeId": "51T0108R17"
+      }, {
+        "routeId": "51T0003R2N"
+      }, {
+        "routeId": "51T0019R4"
+      }, {
+        "routeId": "51T0203R3"
+      }, {
+        "routeId": "51T0045R3"
+      }, {
+        "routeId": "51T0192R2"
+      }, {
+        "routeId": "51T0112RG1"
+      }, {
+        "routeId": "51T0215R3"
+      }, {
+        "routeId": "51T0176R13"
+      }, {
+        "routeId": "51T0033R3"
+      }, {
+        "routeId": "51T0103R16"
+      }, {
+        "routeId": "51T0120R11"
+      }, {
+        "routeId": "51T0128R3"
+      }, {
+        "routeId": "51T0187R15"
+      }, {
+        "routeId": "51T0137RT1"
+      }, {
+        "routeId": "51T0204R3"
+      }, {
+        "routeId": "51T0046R3"
+      }, {
+        "routeId": "51T0193R13"
+      }, {
+        "routeId": "51T0115R14"
+      }, {
+        "routeId": "51T0095R2"
+      }, {
+        "routeId": "51T0216R3"
+      }, {
+        "routeId": "51T0034R3"
+      }, {
+        "routeId": "51T0023R8"
+      }, {
+        "routeId": "51T0100RL3"
+      }, {
+        "routeId": "51T0205R3"
+      }, {
+        "routeId": "51T0104R16"
+      }, {
+        "routeId": "51T0001R1"
+      }, {
+        "routeId": "51T0172R15"
+      }, {
+        "routeId": "51T0194R3"
+      }, {
+        "routeId": "51T0188R15"
+      }, {
+        "routeId": "51T0109RT2"
+      }, {
+        "routeId": "51T0096R2"
+      }, {
+        "routeId": "51T0217R3"
+      }, {
+        "routeId": "51T0024R8"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat.",
+          "language": "es"
+        }, {
+          "text": "Sense servei ferroviari per obres a l\u0027entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_525563",
+    "alert": {
+      "activePeriod": [{
+        "start": "1794396000"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0110RT2"
+      }, {
+        "routeId": "51T0139R13"
+      }, {
+        "routeId": "51T0040R3"
+      }, {
+        "routeId": "51T0025R2"
+      }, {
+        "routeId": "51T0206R3"
+      }, {
+        "routeId": "51T0002R1"
+      }, {
+        "routeId": "51T0195R3"
+      }, {
+        "routeId": "51T0094R11"
+      }, {
+        "routeId": "51T0138RT1"
+      }, {
+        "routeId": "51T0140R13"
+      }, {
+        "routeId": "51T0105R16"
+      }, {
+        "routeId": "51T0218R3"
+      }, {
+        "routeId": "51T0013R2"
+      }, {
+        "routeId": "51T0116R14"
+      }, {
+        "routeId": "51T0041R4"
+      }, {
+        "routeId": "51T0207R3"
+      }, {
+        "routeId": "51T0015R3"
+      }, {
+        "routeId": "51T0026R2"
+      }, {
+        "routeId": "51T0213R13"
+      }, {
+        "routeId": "51T0123R15"
+      }, {
+        "routeId": "51T0210R3"
+      }, {
+        "routeId": "51T0196R3"
+      }, {
+        "routeId": "51T0014R2"
+      }, {
+        "routeId": "51T0164R15"
+      }, {
+        "routeId": "51T0106R16"
+      }, {
+        "routeId": "51T0042R4"
+      }, {
+        "routeId": "51T0208R3"
+      }, {
+        "routeId": "51T0016R3"
+      }, {
+        "routeId": "51T0039R3"
+      }, {
+        "routeId": "51T0211R3"
+      }, {
+        "routeId": "51T0048RL4"
+      }, {
+        "routeId": "51T0197R3"
+      }, {
+        "routeId": "51T0098R15"
+      }, {
+        "routeId": "51T0030R7"
+      }, {
+        "routeId": "51T0101R14"
+      }, {
+        "routeId": "51T0027R2"
+      }, {
+        "routeId": "51T0175R13"
+      }, {
+        "routeId": "51T0200R3"
+      }, {
+        "routeId": "51T0093R11"
+      }, {
+        "routeId": "51T0020R4"
+      }, {
+        "routeId": "51T0209R3"
+      }, {
+        "routeId": "51T0212R3"
+      }, {
+        "routeId": "51T0198R3"
+      }, {
+        "routeId": "51T0113R15"
+      }, {
+        "routeId": "51T0163R15"
+      }, {
+        "routeId": "51T0107R17"
+      }, {
+        "routeId": "51T0031R4"
+      }, {
+        "routeId": "51T0124R15"
+      }, {
+        "routeId": "51T0028R2"
+      }, {
+        "routeId": "51T0201R3"
+      }, {
+        "routeId": "51T0111RG1"
+      }, {
+        "routeId": "51T0202R3"
+      }, {
+        "routeId": "51T0102R14"
+      }, {
+        "routeId": "51T0191R2"
+      }, {
+        "routeId": "51T0010R2S"
+      }, {
+        "routeId": "51T0119R11"
+      }, {
+        "routeId": "51T0199R3"
+      }, {
+        "routeId": "51T0004R2N"
+      }, {
+        "routeId": "51T0214R4"
+      }, {
+        "routeId": "51T0032R4"
+      }, {
+        "routeId": "51T0047RL4"
+      }, {
+        "routeId": "51T0171R15"
+      }, {
+        "routeId": "51T0029R7"
+      }, {
+        "routeId": "51T0099RL3"
+      }, {
+        "routeId": "51T0127R3"
+      }, {
+        "routeId": "51T0097R15"
+      }, {
+        "routeId": "51T0114R15"
+      }, {
+        "routeId": "51T0108R17"
+      }, {
+        "routeId": "51T0003R2N"
+      }, {
+        "routeId": "51T0019R4"
+      }, {
+        "routeId": "51T0203R3"
+      }, {
+        "routeId": "51T0045R3"
+      }, {
+        "routeId": "51T0192R2"
+      }, {
+        "routeId": "51T0112RG1"
+      }, {
+        "routeId": "51T0215R3"
+      }, {
+        "routeId": "51T0176R13"
+      }, {
+        "routeId": "51T0033R3"
+      }, {
+        "routeId": "51T0103R16"
+      }, {
+        "routeId": "51T0120R11"
+      }, {
+        "routeId": "51T0128R3"
+      }, {
+        "routeId": "51T0187R15"
+      }, {
+        "routeId": "51T0137RT1"
+      }, {
+        "routeId": "51T0204R3"
+      }, {
+        "routeId": "51T0046R3"
+      }, {
+        "routeId": "51T0193R13"
+      }, {
+        "routeId": "51T0115R14"
+      }, {
+        "routeId": "51T0095R2"
+      }, {
+        "routeId": "51T0216R3"
+      }, {
+        "routeId": "51T0034R3"
+      }, {
+        "routeId": "51T0023R8"
+      }, {
+        "routeId": "51T0100RL3"
+      }, {
+        "routeId": "51T0205R3"
+      }, {
+        "routeId": "51T0104R16"
+      }, {
+        "routeId": "51T0001R1"
+      }, {
+        "routeId": "51T0172R15"
+      }, {
+        "routeId": "51T0194R3"
+      }, {
+        "routeId": "51T0188R15"
+      }, {
+        "routeId": "51T0109RT2"
+      }, {
+        "routeId": "51T0096R2"
+      }, {
+        "routeId": "51T0217R3"
+      }, {
+        "routeId": "51T0024R8"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Por obras de Adif en el entorno de Castelldefels, del 12 de noviembre al 14 de diciembre se modifica temporalmente el servicio de la línea R2. Los trenes Granollers Centre - Castelldefels iniciarán y finalizarán su recorrido en Gavà.",
+          "language": "es"
+        }, {
+          "text": "Per obres d\u0027Adif a l\u0027entorn de Castelldefels, del 12 de novembre al 14 de desembre es modifica temporalment el servei de la línia R2. Els trens Granollers Centre - Castelldefels iniciaran i finalitzaran el seu recorregut a Gavà.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_521807",
+    "alert": {
+      "activePeriod": [{
+        "start": "1792911960"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0048RL4"
+      }, {
+        "routeId": "51T0047RL4"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Circulación ferroviaria entre Lleida Pirineus y Manresa. El tramo entre Manresa y Terrassa Estació del Nord se realiza mediante los servicios de la línea R4.",
+          "language": "es"
+        }, {
+          "text": "Circulació ferroviària entre Lleida Pirineus i Manresa. El tram entre Manresa i Terrassa Estació del Nord es realitza mitjançant els serveis de la línia R4.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_521824",
+    "alert": {
+      "activePeriod": [{
+        "start": "1792911900"
+      }],
+      "informedEntity": [{
+        "routeId": "51T0139R13"
+      }, {
+        "routeId": "51T0140R13"
+      }, {
+        "routeId": "51T0213R13"
+      }, {
+        "routeId": "51T0175R13"
+      }, {
+        "routeId": "51T0176R13"
+      }, {
+        "routeId": "51T0193R13"
+      }, {
+        "routeId": "51T0116R14"
+      }, {
+        "routeId": "51T0101R14"
+      }, {
+        "routeId": "51T0102R14"
+      }, {
+        "routeId": "51T0115R14"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Servicio ferroviario entre Lleida Pirineus - Les Borges Blanques y entre La Plana Picamoixons - Barcelona Estació de França. Servicio alternativo por carretera entre Lleida Pirineus - La Plana Picamoixons.",
+          "language": "es"
+        }, {
+          "text": "Servei ferroviari entre Lleida Pirineus i les Borges Blanques, i entre la Plana Picamoixons i Barcelona Estació de França. Servei alternatiu per carretera entre Lleida Pirineus i La Plana Picamoixons.",
+          "language": "es"
+        }]
+      }
+    }
+  }, {
+    "id": "AVISO_532440",
+    "alert": {
+      "activePeriod": [{
+        "start": "1797250740"
+      }],
+      "informedEntity": [{
+        "routeId": "45T0002C1"
+      }, {
+        "routeId": "45T0001C1"
+      }],
+      "descriptionText": {
+        "translation": [{
+          "text": "Línea C1. Tren con salida prevista a las 13:00h de la estación de Cartagena Plaza Bastarreche con destino Los Nietos, efectúa su salida con 15 minutos de retraso. Debida a tráfico ferroviario.",
+          "language": "es"
+        }]
+      }
+    }
+  }]
+}
